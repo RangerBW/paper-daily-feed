@@ -3,7 +3,7 @@ name: Daily paper feeds
 on:
   workflow_dispatch:
   schedule:
-    - cron: "30 0 * * *" # 08:30 Asia/Shanghai
+    - cron: "0 23 * * *" # 07:00 Asia/Shanghai on the following day
 
 permissions:
   contents: write
